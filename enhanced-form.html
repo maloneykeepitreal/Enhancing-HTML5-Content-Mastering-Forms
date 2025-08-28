@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel & Tourism Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+    }
+    header, footer {
+      background: #006699;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+    main {
+      padding: 1rem 2rem;
+    }
+    section {
+      margin-bottom: 2rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    table, th, td {
+      border: 1px solid #444;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+    form {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      max-width: 700px;
+      margin: auto;
+    }
+    fieldset {
+      margin-bottom: 1.5rem;
+      border: 1px solid #ccc;
+      padding: 1rem;
+    }
+    legend {
+      font-weight: bold;
+    }
+    label {
+      display: block;
+      margin-top: 0.5rem;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 0.3rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      background: #006699;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #004466;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Explore Kenya: Travel & Tourism</h1>
+    <p>Adventure, Culture, and Wildlife</p>
+  </header>
+
+  <main>
+    <!-- Section with List -->
+    <section>
+      <h2>Top Attractions</h2>
+      <ul>
+        <li>Masai Mara National Reserve</li>
+        <li>Mount Kenya Climbing</li>
+        <li>Diani Beach</li>
+        <li>Amboseli National Park</li>
+        <li>Nairobi National Museum</li>
+      </ul>
+    </section>
+
+    <!-- Section with Table -->
+    <section>
+      <h2>Sample Tour Packages</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Package</th>
+            <th>Duration</th>
+            <th>Price (USD)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Safari Adventure</td>
+            <td>5 Days</td>
+            <td>1200</td>
+          </tr>
+          <tr>
+            <td>Beach Holiday</td>
+            <td>7 Days</td>
+            <td>1500</td>
+          </tr>
+          <tr>
+            <td>Mountaineering</td>
+            <td>4 Days</td>
+            <td>1000</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Section with Media -->
+    <section>
+      <h2>Travel Experience</h2>
+      <p>Watch a glimpse of the Kenyan safari experience:</p>
+      <video width="100%" controls>
+        <source src="safari.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <!-- Section with Form -->
+    <section>
+      <h2>Book Your Tour</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" required minlength="3" placeholder="Enter your full name">
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" required placeholder="example@email.com" autocomplete="on">
+
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="10-digit number">
+        </fieldset>
+
+        <fieldset>
+          <legend>Booking Details</legend>
+          <label for="destination">Choose Destination:</label>
+          <select id="destination" name="destination" required>
+            <option value="">--Select--</option>
+            <option value="masai-mara">Masai Mara</option>
+            <option value="diani">Diani Beach</option>
+            <option value="amboseli">Amboseli Park</option>
+            <option value="mount-kenya">Mount Kenya</option>
+          </select>
+
+          <label for="date">Travel Date:</label>
+          <input type="date" id="date" name="date" required>
+
+          <label for="travelers">Number of Travelers:</label>
+          <input type="number" id="travelers" name="travelers" min="1" max="10" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Payment Information</legend>
+          <label for="card">Card Number:</label>
+          <input type="text" id="card" name="card" pattern="[0-9]{16}" placeholder="16-digit card number" required>
+
+          <label for="expiry">Expiry Date:</label>
+          <input type="month" id="expiry" name="expiry" required>
+
+          <label for="cvv">CVV:</label>
+          <input type="password" id="cvv" name="cvv" pattern="[0-9]{3}" required placeholder="3-digit code">
+        </fieldset>
+
+        <fieldset>
+          <legend>Additional Requests</legend>
+          <label for="notes">Special Notes:</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Any special request..."></textarea>
+        </fieldset>
+
+        <button type="submit">Submit Booking</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Explore Kenya Tours. All rights reserved.</p>
+  </footer>
+</body>
+</html>
